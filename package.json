@@ -1,0 +1,42 @@
+{
+  "name": "langchain-postgres-ai",
+  "version": "1.0.0",
+  "description": "Node.js application with LangChain integration for three PostgreSQL databases using Claude Sonnet 4",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "setup": "node src/setup.js"
+  },
+  "keywords": [
+    "langchain",
+    "postgresql",
+    "ai",
+    "cli",
+    "database",
+    "claude",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "@langchain/anthropic": "^0.2.9",
+    "@langchain/community": "^0.2.16",
+    "@langchain/core": "^0.2.12",
+    "boxen": "^7.1.1",
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "compromise": "^14.10.0",
+    "dotenv": "^16.3.1",
+    "googleapis": "^126.0.1",
+    "inquirer": "^9.3.7",
+    "ora": "^7.0.1",
+    "pg": "^8.11.3",
+    "typeorm": "^0.3.17"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.10.9"
+  }
+}
